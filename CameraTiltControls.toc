@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120105, 16001
 ## Version: v1.0.8
 ## Title: CameraTiltControls
 ## Notes: Exposes some settings to tilt the camera upwards.|n|n/ctc or /cameratiltcontrols
